@@ -83,6 +83,7 @@ memory/L4_raw_sessions/*
 
 # Memory management
 !memory/memory_cleanup_sop.md
+!memory/memory_cleanup.py
 
 # Visual Studio
 .vs/
